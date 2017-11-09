@@ -1,16 +1,16 @@
 <table>
 <tr>
 <td>
-    Pas
+    ****Pas
 </td>
 <td>
-    Secventa de operatii
+    ****Secventa de operatii
 </td>
 <td>
-    Rezultat asteptat
+    ****Rezultat asteptat
 </td>
 <td>
-    Validare
+    ****Validare
 </td>
 </tr>
 <tr>
