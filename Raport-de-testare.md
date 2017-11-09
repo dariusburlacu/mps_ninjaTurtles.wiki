@@ -4,7 +4,7 @@
   <b>Pas</b>  
 </td>
 <td align="center">
-   <\b>Secventa de operatii
+   </b>Secventa de operatii
 </td>
 <td>
     **Rezultat asteptat**
