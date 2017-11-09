@@ -57,16 +57,30 @@
 </tr>
 <tr>
 <td>
-    Meniu selectare turnuri
+    Selectare turnuri
 </td>
 <td>
-    Pozitionarea meniului in partea de jos a paginii la apasarea tastei z
+    Apasarea pe un turn si alegerea unei zone disponibile pe harta
 </td>
 <td>
-    Rezultat
+    Construirea turnului in limita banutilor
 </td>
 <td>
-    Validat
+    Da
+</td>
+</tr>
+<tr>
+<td>
+    Scaderea banutilor la cumpararea unui turn sau a FPS-ului
+</td>
+<td>
+    Construirea unui turn sau selectia FPS-ului
+</td>
+<td>
+    Scaderea banutilor in functie de costuri
+</td>
+<td>
+    Da
 </td>
 </tr>
 </table>
