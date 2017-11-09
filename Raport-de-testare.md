@@ -113,27 +113,13 @@
 </tr>
 <tr>
 <td>
-    Cresterea banutilor
-</td>
-<td>
-    Distrugerea unui inamic de catre un turn sau FPS
-</td>
-<td>
-    Cresterea banutilor in functie de tipul inamicului
-</td>
-<td>
-    Da
-</td>
-</tr>
-<tr>
-<td>
     Diferente inamici
 </td>
 <td>
     Lansare proiectile catre inamici
 </td>
 <td>
-    Inamicii sunt distrusi de un numar diferit de proiectile in fuctie de tipul lor
+    Inamicii sunt distrusi de un numar diferit de proiectile in functie de tipul lor
 </td>
 <td>
     Da
@@ -147,7 +133,7 @@
     Lansare proiectile cu fiecare turn catre acelasi tip de inamic
 </td>
 <td>
-    Distrugerea inamicilor de un numar dierit de proiectile in functie de turnul ce le-a lansat
+    Distrugerea inamicilor de un numar diferit de proiectile in functie de turnul ce le-a lansat
 </td>
 <td>
     Da
