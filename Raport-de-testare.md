@@ -21,7 +21,7 @@
     Intrare in joc si vizualizare harta.
 </td>
 <td>
-    Randare harta cu drumuri marcate diferit față de restul decorului
+    Afisare harta cu drumuri marcate diferit față de restul decorului
 </td>
 <td>
     Da
