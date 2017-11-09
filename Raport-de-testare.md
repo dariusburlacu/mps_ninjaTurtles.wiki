@@ -111,4 +111,88 @@
     Da
 </td>
 </tr>
+<tr>
+<td>
+    Cresterea banutilor
+</td>
+<td>
+    Distrugerea unui inamic de catre un turn sau FPS
+</td>
+<td>
+    Cresterea banutilor in functie de tipul inamicului
+</td>
+<td>
+    Da
+</td>
+</tr>
+<tr>
+<td>
+    Diferente inamici
+</td>
+<td>
+    Lansare proiectile catre inamici
+</td>
+<td>
+    Inamicii sunt distrusi de un numar diferit de proiectile in fuctie de tipul lor
+</td>
+<td>
+    Da
+</td>
+</tr>
+<tr>
+<td>
+    Diferente turnuri
+</td>
+<td>
+    Lansare proiectile cu fiecare turn catre acelasi tip de inamic
+</td>
+<td>
+    Distrugerea inamicilor de un numar dierit de proiectile in functie de turnul ce le-a lansat
+</td>
+<td>
+    Da
+</td>
+</tr>
+<tr>
+<td>
+    Utilizare FPS
+</td>
+<td>
+    Apasare pe butonul aferent FPS-ului si folosirea acestuia
+</td>
+<td>
+    Folosirea FPS-ului pe un intreg nivel cu proiectile nelimitate si controlul acestuia din "W", "A", "S", "D" si "click stanga".Dupa incheierea nivelului, FPS-ul trebuie sa fie cumparat din nou.
+</td>
+<td>
+    Da
+</td>
+</tr>
+<tr>
+<td>
+    Damage baza
+</td>
+<td>
+    Lasarea inamicilor sa ajunga in baza
+</td>
+<td>
+    Scaderea vietii cu valoarea 50 cand un inamic ajunge in baza
+</td>
+<td>
+    Da
+</td>
+</tr>
+<tr>
+<td>
+    Terminare joc
+</td>
+<td>
+    Lansarea inamiclor sa ajunga in baza in vederea scaderii vietii la 0
+</td>
+<td>
+    Incheierea jocului si afisarea textului "Game over" cand viata ajunge la 0
+</td>
+<td>
+    Da
+</td>
+</tr>
 </table>
