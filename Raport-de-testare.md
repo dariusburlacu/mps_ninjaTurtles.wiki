@@ -1,0 +1,30 @@
+<table>
+<tr>
+<td>
+    Task
+</td>
+<td>
+    Verificare
+</td>
+<td>
+    Rezultat
+</td>
+<td>
+    Validat
+</td>
+</tr>
+<tr>
+<td>
+    Meniu selectare turnuri
+</td>
+<td>
+    Pozitionarea meniului in partea de jos a paginii la apasarea tastei z
+</td>
+<td>
+    Rezultat
+</td>
+<td>
+    Validat
+</td>
+</tr>
+</table>
