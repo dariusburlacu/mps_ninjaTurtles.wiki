@@ -83,4 +83,32 @@
     Da
 </td>
 </tr>
+<tr>
+<td>
+    Cresterea banutilor
+</td>
+<td>
+    Distrugerea unui inamic de catre un turn sau FPS
+</td>
+<td>
+    Cresterea banutilor in functie de tipul inamicului
+</td>
+<td>
+    Da
+</td>
+</tr>
+<tr>
+<td>
+    Generarea inamicilor in valuri
+</td>
+<td>
+    Testare a mai multor nivele
+</td>
+<td>
+    Generarea unui val de inamici la fiecare nivel
+</td>
+<td>
+    Da
+</td>
+</tr>
 </table>
