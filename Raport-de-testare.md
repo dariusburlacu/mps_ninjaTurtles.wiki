@@ -1,6 +1,6 @@
 <table>
 <tr>
-<td>
+<td align="center">
   <b>Pas</b>  
 </td>
 <td>
