@@ -1,16 +1,16 @@
 <table>
 <tr>
 <td align="center">
-  <b>Pas</b>  
+  <b\>Pas  
 </td>
 <td align="center">
    <b\>Secventa de operatii
 </td>
-<td>
-    **Rezultat asteptat**
+<td align="center">
+    <b\>Rezultat asteptat
 </td>
-<td>
-    **Validare**
+<td align="center">
+    <b\>Validare
 </td>
 </tr>
 <tr>
