@@ -1,16 +1,16 @@
 <table>
 <tr>
 <td>
-    Task
+    Pas
 </td>
 <td>
-    Verificare
+    Secventa de operatii
 </td>
 <td>
-    Rezultat
+    Rezultat asteptat
 </td>
 <td>
-    Validat
+    Validare
 </td>
 </tr>
 <tr>
