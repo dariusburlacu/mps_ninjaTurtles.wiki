@@ -1,7 +1,8 @@
 <table>
 <tr>
 <td>
-    **Pas**
+**fd**
+    
 </td>
 <td>
     **Secventa de operatii**
